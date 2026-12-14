@@ -1,0 +1,4 @@
+# Nunca publicar executaveis nem builds nao intencionais
+*.exe
+dist/
+.DS_Store
